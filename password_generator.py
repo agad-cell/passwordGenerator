@@ -1,9 +1,10 @@
-
+# password history
+#  add digits
 import random
 upper_case = "HGDERHGDSFJHBFUYEIRNMCBHGATDUISDFGIOQWOIJCZXBHAYDTGSKDFHBNX"
 lower_case = "hghturyabahjuuytcghnbskjjreikdfilabaafrvfjashjvewjhbqwerjbba"
 special_characters = "@#$%^*?"
-
+numbers = "range(0, 10)"
 password = (
             random.choices(upper_case, k=2)+
             random.choices(lower_case, k=2))
@@ -21,9 +22,19 @@ if user_need=="yes":
               random.choices(special_characters, k=2)+
               random.choices(lower_case, k=2))
 else:
+    password=(random.choices(upper_case, k=2)+
+              random.choices(special_characters, k=2))
+
+user_need_number=input("Do u wanna enter numbers ").lower().strip()
+if user_need_number=="yes":
     password = (
             random.choices(upper_case, k=2)+
-            random.choices(lower_case, k=2))
+            random.choices(lower_case, k=2)+
+            random.choices(special_characters, k=2)+
+            random.choices(numbers, k=2))
+else:
+    password=(random.choices(upper_case, k=2)+
+              random.choices(special_characters, k=2))
 
 
 
