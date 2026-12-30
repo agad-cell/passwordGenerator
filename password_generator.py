@@ -4,7 +4,7 @@ import random
 upper_case = "HGDERHGDSFJHBFUYEIRNMCBHGATDUISDFGIOQWOIJCZXBHAYDTGSKDFHBNX"
 lower_case = "hghturyabahjuuytcghnbskjjreikdfilabaafrvfjashjvewjhbqwerjbba"
 special_characters = "@#$%^*?"
-numbers = "range(0, 10)"
+numbers = "0123456789"
 password = (
             random.choices(upper_case, k=2)+
             random.choices(lower_case, k=2))
@@ -16,25 +16,20 @@ while True:
         continue
     break
     
-user_need = input("Do u wanna add special charracter(#$^*&*@) in password ").lower().strip()
+user_need = input("Do u wanna add special charracter(#$^*&*@) in password (yes/no) ").lower().strip()
 if user_need=="yes":
-    password=(random.choices(upper_case, k=2)+
-              random.choices(special_characters, k=2)+
-              random.choices(lower_case, k=2))
-else:
-    password=(random.choices(upper_case, k=2)+
-              random.choices(special_characters, k=2))
+    password+=random.choices(special_characters, k=2)
+elif user_need=="no":
+    print("okie")
 
 user_need_number=input("Do u wanna enter numbers ").lower().strip()
 if user_need_number=="yes":
-    password = (
-            random.choices(upper_case, k=2)+
-            random.choices(lower_case, k=2)+
-            random.choices(special_characters, k=2)+
-            random.choices(numbers, k=2))
-else:
-    password=(random.choices(upper_case, k=2)+
-              random.choices(special_characters, k=2))
+    password += random.choices(numbers, k=2)
+            
+elif user_need_number=="no":
+    print("okie")
+
+
 
 
 
