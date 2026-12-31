@@ -1,5 +1,4 @@
-# password history
-#  add digits
+
 import random
 upper_case = "HGDERHGDSFJHBFUYEIRNMCBHGATDUISDFGIOQWOIJCZXBHAYDTGSKDFHBNX"
 lower_case = "hghturyabahjuuytcghnbskjjreikdfilabaafrvfjashjvewjhbqwerjbba"
@@ -29,12 +28,10 @@ if user_need_number=="yes":
 elif user_need_number=="no":
     print("okie")
 
-
-
-
-
-
-
 result = "".join(random.choices(password, k=length))
 
 print("Your Password is:", result)
+
+
+
+
