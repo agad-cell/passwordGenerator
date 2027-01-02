@@ -32,6 +32,8 @@ result = "".join(random.choices(password, k=length))
 
 print("Your Password is:", result)
 
+input("Press Enter to exit... ")
+
 
 
 
